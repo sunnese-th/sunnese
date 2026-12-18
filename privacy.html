@@ -29,6 +29,7 @@ a:hover{text-decoration-thickness:2px}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 18px;overflow-x:auto}
 .tabs a{display:block;padding:10px 12px 11px;color:var(--muted);text-decoration:none;font-size:15px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
 .tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--red);font-weight:600}
+li>ul{margin:8px 0 4px}code{font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 18px 28px}
 h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Sukhumvit Set","Noto Serif Thai",serif;font-weight:600;font-size:28px;line-height:1.3;margin:0 0 4px}
 .sub{margin:0 0 4px;color:var(--muted);font-size:15px}
@@ -73,15 +74,16 @@ html:not([data-lang]) .tabs span[lang="en"]::before{content:" / "}
 
 <h1>นโยบายความเป็นส่วนตัว</h1>
 <p class="sub">Sunnese — แอปฝึกฟังบทสนทนาภาษาจีน (HSK 3.0)</p>
-<p class="date">มีผลตั้งแต่วันที่ 13 ธันวาคม 2569</p>
+<p class="date">มีผลตั้งแต่วันที่ 19 ธันวาคม 2569</p>
 
-<p>นโยบายนี้อธิบายว่าแอป Sunnese (“Sunnese” หรือ “แอป”) จัดการข้อมูลอย่างไร Sunnese พัฒนาและเผยแพร่โดย Faseer D Prakob (“เรา”) เราออกแบบแอปให้คุณเรียนได้โดยไม่ต้องให้ข้อมูลส่วนบุคคลใด ๆ กับเรา ข้อมูลเดียวที่ออกจากเครื่องของคุณคือข้อมูลการซื้อแบบไม่ระบุตัวตนตามข้อ 4 ซึ่งจำเป็นต่อการปลดล็อกและกู้คืน Sunnese Pro</p>
+<p>นโยบายนี้อธิบายว่าแอป Sunnese (“Sunnese” หรือ “แอป”) จัดการข้อมูลอย่างไร Sunnese พัฒนาและเผยแพร่โดย Faseer D Prakob (“เรา”) เราออกแบบแอปให้คุณเรียนได้โดยไม่ต้องให้ข้อมูลส่วนบุคคลใด ๆ กับเรา ข้อมูลที่ออกจากเครื่องของคุณมีเพียงข้อมูลแบบไม่ระบุตัวตนตามข้อ 1 ได้แก่ ข้อมูลการซื้อ ซึ่งจำเป็นต่อการปลดล็อกและกู้คืน Sunnese Pro และตัวนับการใช้งาน ซึ่งส่งเฉพาะเมื่อคุณยินยอมเท่านั้น</p>
 
 <div class="summary">
 <h2>สรุปสั้น ๆ</h2>
 <ul>
 <li>ไม่ต้องสมัครสมาชิกหรือสร้างบัญชี และแอปไม่เคยขอชื่อ อีเมล หรือข้อมูลติดต่ออื่นของคุณ</li>
-<li>ความคืบหน้าการเรียนและการตั้งค่าบันทึกไว้ในเครื่องของคุณเท่านั้น</li>
+<li>รายละเอียดการเรียน คำศัพท์ที่คุณบันทึก และการตั้งค่า เก็บไว้ในเครื่องของคุณ</li>
+<li>ตั้งแต่เวอร์ชัน 1.0.3 แอปจะถามคุณหนึ่งครั้งว่ายินยอมให้ส่งตัวนับการใช้งานแบบไม่ระบุตัวตน 10 รายการ (เช่น จำนวนบทที่เริ่มฟัง) หรือไม่ หากคุณไม่ตกลง แอปจะไม่ส่ง และคุณเปลี่ยนคำตอบได้ทุกเมื่อที่ ตั้งค่า › ส่งสถิติการใช้งาน</li>
 <li>แอปใช้บริการ RevenueCat เพื่อปลดล็อกและกู้คืน Sunnese Pro ซึ่งจะได้รับรหัสผู้ใช้แบบไม่ระบุตัวตน ประวัติการซื้อ Sunnese และข้อมูลการใช้งานพื้นฐาน โดยไม่เชื่อมโยงกับตัวตนของคุณ</li>
 <li>ไม่มีโฆษณา และไม่มีการติดตามคุณข้ามแอปหรือเว็บไซต์ของบริษัทอื่น</li>
 <li>การชำระเงินทั้งหมดดำเนินการโดย Apple (App Store) หรือ Google (Google Play)</li>
@@ -95,10 +97,26 @@ html:not([data-lang]) .tabs span[lang="en"]::before{content:" / "}
 <li><strong>รหัสผู้ใช้</strong> — รหัสสุ่มแบบไม่ระบุตัวตนที่แอปสร้างขึ้น (ไม่ใช่ Apple ID บัญชี Google หรืออีเมลของคุณ) ใช้เพื่อปลดล็อกและกู้คืนการซื้อของคุณ (เพื่อการทำงานของแอป)</li>
 <li><strong>ประวัติการซื้อ</strong> — สินค้าของ Sunnese ที่บัญชีร้านค้าของคุณเป็นเจ้าของ และเวลาที่ซื้อ ต่ออายุ ยกเลิก หรือคืนเงิน (เพื่อการทำงานของแอปและการวิเคราะห์)</li>
 <li><strong>การโต้ตอบกับผลิตภัณฑ์</strong> — ข้อมูลการใช้งานพื้นฐาน เช่น เวลาที่เปิดแอปและการใช้งานที่เกี่ยวกับการซื้อ พร้อมข้อมูลทางเทคนิค เช่น รุ่นเครื่อง ระบบปฏิบัติการ เวอร์ชันแอป ประเทศ และภาษาที่ตั้งไว้ (เพื่อการวิเคราะห์)</li>
+<li><strong>ตัวนับการใช้งาน (ตั้งแต่เวอร์ชัน 1.0.3)</strong> — ส่งเฉพาะเมื่อคุณยินยอม เป็นค่าสรุป 10 รายการต่อไปนี้ ผูกกับรหัสผู้ใช้แบบสุ่มเท่านั้น (เพื่อการวิเคราะห์)
+<ul>
+<li>เวอร์ชันของแอป (<code>app_ver</code>)</li>
+<li>เป้าหมายการฟังต่อวัน เป็นนาที (<code>daily_goal_min</code>)</li>
+<li>ผ่านหน้าแนะนำแอปแล้วหรือยัง (<code>onboarding_done</code>)</li>
+<li>ระดับสูงสุดที่เคยเริ่มฟัง (<code>highest_level</code>)</li>
+<li>จำนวนบทที่เริ่มฟัง (<code>lessons_started_cnt</code>)</li>
+<li>จำนวนบทที่ฟังจบ (<code>lessons_done_cnt</code>)</li>
+<li>รหัสของบทที่ฟังล่าสุด (<code>last_lesson_id</code>)</li>
+<li>จำนวนครั้งที่เปิดดูความหมายคำ (<code>vocab_taps_cnt</code>)</li>
+<li>จำนวนครั้งที่เปิดหน้า Sunnese Pro (<code>paywall_views_cnt</code>)</li>
+<li>เปิดหน้า Sunnese Pro ครั้งล่าสุดจากส่วนไหนของแอป (<code>last_paywall_src</code>)</li>
+</ul></li>
 </ul>
+<p>ตัวนับการใช้งานไม่มีชื่อ อีเมล ข้อความที่คุณพิมพ์ค้นหา รายการคำที่คุณบันทึกหรือแตะดู หรือเวลาเรียนในแต่ละวัน</p>
+<p><strong>การขอความยินยอม</strong> — หลังจบหน้าแนะนำ แอปจะถามคุณหนึ่งครั้ง โดยมีปุ่ม “ตกลง” และ “ไม่ส่ง” หากคุณยังไม่ตอบ กด “ไม่ส่ง” หรือปิดหน้านั้นโดยไม่ตอบ แอปจะไม่ส่งตัวนับการใช้งานทั้ง 10 รายการ หากคุณกด “ตกลง” แอปจะส่งค่าสรุป ซึ่งรวมบทที่คุณเคยฟังก่อนหน้านั้น พร้อมกับการทำงานตามปกติของ RevenueCat เช่น เมื่อเปิดหรือออกจากแอป</p>
+<p>คุณให้หรือถอนความยินยอมได้ทุกเมื่อที่ <strong>ตั้งค่า › ส่งสถิติการใช้งาน</strong> เมื่อปิด แอปจะหยุดนับและสั่งลบค่าที่เคยส่งไป ไม่ว่าคุณเลือกแบบใด คุณยังใช้แอปและ Sunnese Pro ได้ตามเดิม</p>
 
 <h2><span class="n">2.</span>ข้อมูลที่บันทึกไว้ในเครื่องของคุณ</h2>
-<p>เพื่อให้แอปทำงานได้ แอปจะบันทึกข้อมูลต่อไปนี้ไว้ในพื้นที่จัดเก็บของแอปบนเครื่องของคุณเท่านั้น</p>
+<p>เพื่อให้แอปทำงานได้ แอปจะบันทึกข้อมูลต่อไปนี้ไว้ในพื้นที่จัดเก็บของแอปบนเครื่องของคุณ</p>
 <ul>
 <li>ความคืบหน้าการเรียน — บทและประโยคที่ฟังค้างไว้ และบทที่ฟังจบแล้ว</li>
 <li>บทสนทนาและคำศัพท์ที่คุณบันทึกไว้</li>
@@ -106,30 +124,37 @@ html:not([data-lang]) .tabs span[lang="en"]::before{content:" / "}
 <li>การตั้งค่า เช่น ความเร็วเสียง การแสดงพินอินหรือคำแปลไทย เสียงอ่านคำศัพท์ และการเล่นซ้ำ</li>
 <li>สถานะว่าคุณผ่านหน้าต้อนรับแล้วหรือยัง</li>
 <li>แพ็กเกจ Sunnese Pro ที่ปลดล็อกอยู่ในเครื่อง</li>
+<li>คำตอบของคุณว่ายินยอมให้ส่งตัวนับการใช้งานหรือไม่ และตัวนับตามข้อ 1 หากคุณยินยอม</li>
 </ul>
-<p>ข้อมูลในรายการนี้ไม่ถูกส่งมาให้เราหรือบุคคลที่สาม และเรามองไม่เห็นข้อมูลนี้ คุณลบข้อมูลได้ทุกเมื่อด้วยการลบแอป หากเปิดการสำรองข้อมูลของเครื่องไว้ (เช่น iCloud Backup หรือการสำรองข้อมูลของ Google) ข้อมูลของแอปอาจรวมอยู่ในข้อมูลสำรองนั้น ซึ่ง Apple หรือ Google ดูแลตามข้อกำหนดของตนเอง</p>
+<p>เราไม่ได้รับรายละเอียดในรายการนี้ สิ่งที่ออกจากเครื่องมีเพียงค่าสรุปที่ระบุไว้ในข้อ 1 (เช่น จำนวนบทที่ฟังจบ รหัสบทล่าสุด และเป้าหมายรายวัน) และส่งเฉพาะเมื่อคุณยินยอม คุณลบข้อมูลในเครื่องได้ทุกเมื่อด้วยการลบแอป หากเปิดการสำรองข้อมูลของเครื่องไว้ (เช่น iCloud Backup หรือการสำรองข้อมูลของ Google) ข้อมูลของแอปอาจรวมอยู่ในข้อมูลสำรองนั้น ซึ่ง Apple หรือ Google ดูแลตามข้อกำหนดของตนเอง</p>
 
 <h2><span class="n">3.</span>เสียงและการอ่านออกเสียง</h2>
 <p>เสียงบทเรียนทั้งหมดอยู่ในตัวแอปและเล่นบนเครื่องของคุณ รวมถึงขณะล็อกหน้าจอ (เล่นเสียงเบื้องหลัง) หากคำใดยังไม่มีไฟล์เสียง แอปอาจใช้ระบบอ่านออกเสียงข้อความ (Text-to-Speech) ที่มากับเครื่องอ่านคำภาษาจีนคำนั้น ระบบนี้มาจากระบบปฏิบัติการของเครื่องหรือโปรแกรมอ่านออกเสียงที่คุณเลือกไว้ในเครื่อง โดยแอปส่งให้เฉพาะข้อความในบทเรียน ไม่ส่งข้อมูลส่วนบุคคล และแอปไม่มีการบันทึกเสียง</p>
 
-<h2><span class="n">4.</span>การซื้อ</h2>
+<h2><span class="n">4.</span>การซื้อและบริการ RevenueCat</h2>
 <p>การสมัครสมาชิก Sunnese Pro และการซื้อแบบตลอดชีพ จำหน่ายและดำเนินการโดย Apple ผ่าน App Store หรือโดย Google ผ่าน Google Play เราไม่ได้รับข้อมูลบัตรหรือบัญชีธนาคาร ชื่อ หรืออีเมลของ Apple ID หรือบัญชี Google ของคุณ</p>
-<p>เพื่อตรวจว่าบัญชีของคุณเป็นเจ้าของสินค้าใด ปลดล็อกเนื้อหาให้ถูกต้อง และกู้คืนการซื้อเมื่อเปลี่ยนเครื่อง แอปใช้บริการ <strong>RevenueCat</strong> (RevenueCat, Inc.) ซึ่งเป็นบริการจัดการการซื้อภายในแอปสำหรับผู้พัฒนาแอป เมื่อเปิดแอป และเมื่อคุณซื้อหรือกู้คืนการซื้อ ซอฟต์แวร์ของ RevenueCat ในแอปจะส่งข้อมูลตามข้อ 1 ไปยัง RevenueCat ได้แก่ รหัสผู้ใช้แบบไม่ระบุตัวตน ประวัติการซื้อ Sunnese (ใบเสร็จหรือโทเค็นการซื้อของร้านค้า) และข้อมูลการใช้งานและข้อมูลทางเทคนิคพื้นฐาน เราใช้ข้อมูลนี้เพื่อให้บริการ Sunnese Pro และดูยอดรวมการซื้อและการใช้งานแบบไม่ระบุตัวตนเพื่อปรับปรุงแอปเท่านั้น หากคุณขอคืนเงินจาก Apple ทาง RevenueCat อาจส่งข้อมูลเกี่ยวกับการซื้อครั้งนั้นและการใช้งานของคุณให้ Apple ด้วย (เช่น ได้รับเนื้อหาแล้วหรือไม่ และใช้แอปมานานเท่าใด) เพื่อให้ Apple พิจารณาคำขอ (ดูข้อกำหนดการใช้งานข้อ 7) ข้อมูลนี้ไม่เชื่อมโยงกับตัวตนของคุณ ไม่ถูกขาย ไม่ใช้เพื่อโฆษณา และไม่ใช้ติดตามคุณข้ามแอปหรือเว็บไซต์ของบริษัทอื่น RevenueCat ประมวลผลข้อมูลนี้แทนเราตาม<a href="https://www.revenuecat.com/privacy" rel="noopener">นโยบายความเป็นส่วนตัวของ RevenueCat</a> ส่วน Apple และ Google ดูแลข้อมูลการซื้อของคุณตามนโยบายความเป็นส่วนตัวของตนเอง ได้แก่ <a href="https://www.apple.com/legal/privacy/" rel="noopener">นโยบายความเป็นส่วนตัวของ Apple</a> และ <a href="https://policies.google.com/privacy" rel="noopener">นโยบายความเป็นส่วนตัวของ Google</a></p>
+<p>เพื่อตรวจว่าบัญชีของคุณเป็นเจ้าของสินค้าใด ปลดล็อกเนื้อหาให้ถูกต้อง และกู้คืนการซื้อเมื่อเปลี่ยนเครื่อง แอปใช้บริการ <strong>RevenueCat</strong> (RevenueCat, Inc.) ซึ่งเป็นบริการจัดการการซื้อภายในแอปสำหรับผู้พัฒนาแอป เมื่อเปิดหรือออกจากแอป และเมื่อคุณซื้อหรือกู้คืนการซื้อ ซอฟต์แวร์ของ RevenueCat ในแอปจะส่งข้อมูลตามข้อ 1 ไปยัง RevenueCat ได้แก่ รหัสผู้ใช้แบบไม่ระบุตัวตน ประวัติการซื้อ Sunnese (ใบเสร็จหรือโทเค็นการซื้อของร้านค้า) ข้อมูลการใช้งานและข้อมูลทางเทคนิคพื้นฐาน และตัวนับการใช้งาน (เฉพาะเมื่อคุณยินยอม) เราใช้ข้อมูลนี้เพื่อให้บริการ Sunnese Pro และดูยอดรวมการซื้อและการใช้งานแบบไม่ระบุตัวตนเพื่อปรับปรุงแอปเท่านั้น หากคุณขอคืนเงินจาก Apple ทาง RevenueCat อาจส่งข้อมูลเกี่ยวกับการซื้อครั้งนั้นและการใช้งานของคุณให้ Apple ด้วย (เช่น ได้รับเนื้อหาแล้วหรือไม่ และใช้แอปมานานเท่าใด) เพื่อให้ Apple พิจารณาคำขอ (ดูข้อกำหนดการใช้งานข้อ 7) ข้อมูลนี้ไม่เชื่อมโยงกับตัวตนของคุณ ไม่ถูกขาย ไม่ใช้เพื่อโฆษณา และไม่ใช้ติดตามคุณข้ามแอปหรือเว็บไซต์ของบริษัทอื่น RevenueCat เก็บข้อมูลบนเซิร์ฟเวอร์ในสหรัฐอเมริกา และประมวลผลข้อมูลนี้แทนเราเพื่อให้บริการข้างต้นเท่านั้น โดยต้องคุ้มครองข้อมูลไม่น้อยกว่าที่นโยบายนี้กำหนด ตาม<a href="https://www.revenuecat.com/privacy" rel="noopener">นโยบายความเป็นส่วนตัวของ RevenueCat</a> ส่วน Apple และ Google ดูแลข้อมูลการซื้อของคุณตามนโยบายความเป็นส่วนตัวของตนเอง ได้แก่ <a href="https://www.apple.com/legal/privacy/" rel="noopener">นโยบายความเป็นส่วนตัวของ Apple</a> และ <a href="https://policies.google.com/privacy" rel="noopener">นโยบายความเป็นส่วนตัวของ Google</a></p>
+<p><strong>ระยะเวลาเก็บข้อมูล</strong> — เราเก็บข้อมูลตามข้อ 1 ไว้เท่าที่จำเป็นต่อการปลดล็อก กู้คืน และดูแลการซื้อของคุณ และเพื่อดูภาพรวมการใช้งาน หรือจนกว่าคุณจะขอให้ลบ (ดูข้อ 8)</p>
 
 <h2><span class="n">5.</span>ซอฟต์แวร์ของบุคคลที่สาม</h2>
-<p>Sunnese สร้างด้วยเฟรมเวิร์กโอเพนซอร์ส React Native และ Expo โมดูลของ Expo ที่แอปใช้ ได้แก่ การเล่นเสียง ฟอนต์ การเปลี่ยนหน้า การจัดเก็บข้อมูลในเครื่อง หน้าจอเปิดแอป และการอ่านออกเสียงบนเครื่อง ทำงานบนเครื่องของคุณ และไม่ส่งข้อมูลส่วนบุคคลมาให้เราหรือ Expo บริการภายนอกเพียงรายเดียวที่แอปติดต่อคือ RevenueCat สำหรับการซื้อ (ข้อ 4) แอปไม่มี SDK ด้านโฆษณา การรายงานข้อขัดข้อง การเข้าสู่ระบบผ่านโซเชียล หรือการติดตามผู้ใช้</p>
+<p>Sunnese สร้างด้วยเฟรมเวิร์กโอเพนซอร์ส React Native และ Expo โมดูลของ Expo ที่แอปใช้ ได้แก่ การเล่นเสียง ฟอนต์ การเปลี่ยนหน้า การจัดเก็บข้อมูลในเครื่อง หน้าจอเปิดแอป และการอ่านออกเสียงบนเครื่อง ทำงานบนเครื่องของคุณ และไม่ส่งข้อมูลส่วนบุคคลมาให้เราหรือ Expo บริการภายนอกเพียงรายเดียวที่แอปติดต่อคือ RevenueCat สำหรับการซื้อและตัวนับการใช้งาน (ข้อ 1 และข้อ 4) แอปไม่มี SDK ด้านโฆษณา การรายงานข้อขัดข้อง การเข้าสู่ระบบผ่านโซเชียล หรือการติดตามผู้ใช้</p>
 
 <h2><span class="n">6.</span>สิทธิ์การเข้าถึงอุปกรณ์</h2>
 <p>แอปไม่ขอสิทธิ์เข้าถึงกล้อง ไมโครโฟน ตำแหน่งที่ตั้ง รายชื่อติดต่อ รูปภาพ หรือการแจ้งเตือน และใช้ความสามารถเล่นเสียงเบื้องหลังเพียงเพื่อให้บทเรียนเล่นต่อได้ขณะปิดหน้าจอ</p>
 
 <h2><span class="n">7.</span>เด็ก</h2>
-<p>Sunnese เหมาะสำหรับผู้เรียนอายุ 13 ปีขึ้นไป แอปไม่ขอข้อมูลส่วนบุคคลจากผู้ใช้คนใด รวมถึงเด็ก และข้อมูลการซื้อตามข้อ 4 เป็นแบบไม่ระบุตัวตน ไม่เชื่อมโยงกับตัวตนของผู้ใด</p>
+<p>Sunnese เหมาะสำหรับผู้เรียนอายุ 13 ปีขึ้นไป แอปไม่ขอข้อมูลส่วนบุคคลจากผู้ใช้คนใด รวมถึงเด็ก และข้อมูลตามข้อ 1 เป็นแบบไม่ระบุตัวตน ไม่เชื่อมโยงกับตัวตนของผู้ใด</p>
 
 <h2><span class="n">8.</span>ทางเลือกและสิทธิ์ของคุณ</h2>
-<p>เราไม่ถือครองข้อมูลส่วนบุคคลที่ระบุตัวตนผู้ใช้แอป ข้อมูลในเครื่องอยู่ในการควบคุมของคุณ และจะถูกลบเมื่อคุณลบแอป ส่วนบันทึกการซื้อแบบไม่ระบุตัวตนตามข้อ 4 ผูกอยู่กับรหัสสุ่มเท่านั้น หากต้องการให้ลบ ติดต่อเราได้ (การลบอาจทำให้แอปกู้คืนการซื้อให้อัตโนมัติไม่ได้ แต่คุณยังกด “กู้คืนการซื้อ” ได้) หากมีคำถามเกี่ยวกับสิทธิ์ของคุณตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) หรือกฎหมายอื่น เช่น GDPR ของสหภาพยุโรป ติดต่อเราได้ตามช่องทางด้านล่าง</p>
+<p>เราไม่ถือครองข้อมูลส่วนบุคคลที่ระบุตัวตนผู้ใช้แอป ข้อมูลในเครื่องอยู่ในการควบคุมของคุณ และจะถูกลบเมื่อคุณลบแอป ส่วนข้อมูลตามข้อ 1 ผูกอยู่กับรหัสสุ่มเท่านั้น</p>
+<ul>
+<li><strong>ถอนความยินยอมเรื่องตัวนับการใช้งาน</strong> — ปิดที่ ตั้งค่า › ส่งสถิติการใช้งาน (เวอร์ชัน 1.0.3 ขึ้นไป)</li>
+<li><strong>ขอให้ลบข้อมูลที่อยู่กับ RevenueCat</strong> — ส่งอีเมลถึง <a href="mailto:sunnese.support@gmail.com">sunnese.support@gmail.com</a> <strong>หากต้องการขอลบข้อมูล กรุณาแนบรหัสผู้ใช้ (User ID) ที่คัดลอกได้จากหน้าตั้งค่าในแอปมาในอีเมล</strong> (อยู่ล่างสุดของหน้าตั้งค่า เวอร์ชัน 1.0.3 ขึ้นไป) เพราะแอปไม่เก็บอีเมลของคุณ เราจึงต้องใช้รหัสนี้เพื่อหารายการที่จะลบ โปรดคัดลอกรหัสไว้ก่อนลบแอป เราจะลบประวัติการซื้อและตัวนับการใช้งานของรหัสนั้นภายใน 30 วันหลังได้รับอีเมลพร้อมรหัส การลบไม่ได้ยกเลิกการสมัครสมาชิกกับ Apple หรือ Google และอาจทำให้แอปกู้คืนการซื้อให้อัตโนมัติไม่ได้ แต่คุณยังกด “กู้คืนการซื้อ” ได้ หากคุณใช้แอปต่อหลังจากนั้น แอปจะเริ่มส่งข้อมูลตามนโยบายนี้อีกครั้ง</li>
+</ul>
+<p>หากมีคำถามเกี่ยวกับสิทธิ์ของคุณตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) หรือกฎหมายอื่น เช่น GDPR ของสหภาพยุโรป ติดต่อเราได้ตามช่องทางด้านล่าง</p>
 
 <h2><span class="n">9.</span>เมื่อคุณติดต่อเรา</h2>
-<p>หากคุณส่งอีเมลถึงเรา เราจะได้รับที่อยู่อีเมลและข้อความที่คุณเขียนมา เราใช้ข้อมูลนี้เพื่อตอบกลับคุณเท่านั้น เก็บไว้เท่าที่จำเป็นต่อการดำเนินการตามคำขอ และไม่ขายหรือเปิดเผยให้ผู้อื่น</p>
+<p>หากคุณส่งอีเมลถึงเรา เราจะได้รับที่อยู่อีเมลและข้อความที่คุณเขียนมา หากคุณส่งรหัสผู้ใช้มาด้วย เราจะใช้รหัสนั้นเพื่อค้นหารายการซื้อหรือลบข้อมูลตามที่คุณขอเท่านั้น และไม่นำไปเชื่อมกับตัวตนของคุณเพื่อจุดประสงค์อื่น เราใช้ข้อมูลที่คุณส่งมาเพื่อตอบกลับคุณเท่านั้น เก็บไว้เท่าที่จำเป็นต่อการดำเนินการตามคำขอ และไม่ขายหรือเปิดเผยให้ผู้อื่น</p>
 
 <h2><span class="n">10.</span>เว็บไซต์นี้</h2>
 <p>หน้านี้เผยแพร่ผ่านบริการ GitHub Pages เมื่อคุณเข้าชม GitHub อาจบันทึกข้อมูลทางเทคนิค เช่น หมายเลข IP เพื่อความปลอดภัย ตามที่ระบุใน<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">คำชี้แจงความเป็นส่วนตัวของ GitHub</a> ตัวเว็บไซต์นี้ไม่ใช้คุกกี้ ระบบวิเคราะห์ หรือตัวติดตามใด ๆ</p>
@@ -150,15 +175,16 @@ html:not([data-lang]) .tabs span[lang="en"]::before{content:" / "}
 
 <h1>Privacy Policy</h1>
 <p class="sub">Sunnese — Chinese dialogue listening practice (HSK 3.0)</p>
-<p class="date">Effective date: December 13, 2026</p>
+<p class="date">Effective date: December 19, 2026</p>
 
-<p>This Privacy Policy explains how the Sunnese mobile app (“Sunnese” or “the app”) handles information. Sunnese is developed and published by Faseer D Prakob (“we”, “us”). We designed Sunnese so that you can learn without giving us any personal information. The only information that leaves your device is the anonymous purchase information described in section 4, which is needed to unlock and restore Sunnese Pro.</p>
+<p>This Privacy Policy explains how the Sunnese mobile app (“Sunnese” or “the app”) handles information. Sunnese is developed and published by Faseer D Prakob (“we”, “us”). We designed Sunnese so that you can learn without giving us any personal information. Only the anonymous information listed in section 1 leaves your device: purchase information, which is needed to unlock and restore Sunnese Pro, and usage counters, which are sent only if you agree.</p>
 
 <div class="summary">
 <h2>In short</h2>
 <ul>
 <li>No sign-up or account is needed, and the app never asks for your name, email address or other contact details.</li>
-<li>Your learning progress and settings are saved only on your own device.</li>
+<li>The details of your learning, the words you save and your settings are kept on your own device.</li>
+<li>From version 1.0.3 the app asks you once whether you agree to send ten anonymous usage counters (for example, how many lessons were started). If you do not agree, they are not sent. You can change your answer at any time in ตั้งค่า (Settings) › ส่งสถิติการใช้งาน (Send usage statistics).</li>
 <li>To unlock and restore Sunnese Pro, the app uses RevenueCat, which receives an anonymous user ID, your purchase history for Sunnese and basic usage information. This is not linked to your identity.</li>
 <li>No advertising, and no tracking across other companies' apps or websites.</li>
 <li>All payments are handled by Apple (App Store) or Google (Google Play).</li>
@@ -171,42 +197,65 @@ html:not([data-lang]) .tabs span[lang="en"]::before{content:" / "}
 <ul>
 <li><strong>User ID</strong> — a random, anonymous ID created by the app (it is not your Apple ID, Google account or email address), used so that your purchases can be unlocked and restored (app functionality);</li>
 <li><strong>Purchase history</strong> — which Sunnese products your store account owns, and when they were bought, renewed, cancelled or refunded (app functionality and analytics);</li>
-<li><strong>Product interaction</strong> — basic usage information such as when the app was opened and purchase-related activity, together with technical details such as device model, operating system, app version, country and language setting (analytics).</li>
+<li><strong>Product interaction</strong> — basic usage information such as when the app was opened and purchase-related activity, together with technical details such as device model, operating system, app version, country and language setting (analytics);</li>
+<li><strong>Usage counters (from version 1.0.3)</strong> — sent only if you agree: the following ten totals, tied only to the random user ID (analytics):
+<ul>
+<li>the app version (<code>app_ver</code>)</li>
+<li>your daily listening goal in minutes (<code>daily_goal_min</code>)</li>
+<li>whether the introduction was finished (<code>onboarding_done</code>)</li>
+<li>the highest level in which a lesson was started (<code>highest_level</code>)</li>
+<li>the number of lessons started (<code>lessons_started_cnt</code>)</li>
+<li>the number of lessons finished (<code>lessons_done_cnt</code>)</li>
+<li>the code of the last lesson played (<code>last_lesson_id</code>)</li>
+<li>how many times a word's meaning was opened (<code>vocab_taps_cnt</code>)</li>
+<li>how many times the Sunnese Pro page was opened (<code>paywall_views_cnt</code>)</li>
+<li>which part of the app the Sunnese Pro page was last opened from (<code>last_paywall_src</code>)</li>
+</ul></li>
 </ul>
+<p>The usage counters contain no name, no email address, no text you type in the search, no list of the words you save or tap, and no daily learning times.</p>
+<p><strong>Asking for your consent</strong> — after the introduction the app asks you once, with two buttons: “ตกลง” (Agree) and “ไม่ส่ง” (Don't send). If you have not answered yet, choose “ไม่ส่ง”, or close that page without answering, none of the ten counters is sent. If you choose “ตกลง”, the app sends the totals, including lessons you listened to before that, together with RevenueCat's normal activity, for example when the app is opened or left.</p>
+<p>You can give or withdraw your consent at any time in <strong>ตั้งค่า (Settings) › ส่งสถิติการใช้งาน (Send usage statistics)</strong>. When you turn it off, the app stops counting and asks for the values already sent to be deleted. Whatever you choose, the app and Sunnese Pro work as before.</p>
 
 <h2><span class="n">2.</span>Information saved on your device</h2>
-<p>To work properly, the app saves the following information in its own storage on your device only:</p>
+<p>To work properly, the app saves the following information in its own storage on your device:</p>
 <ul>
 <li>learning progress — the lesson and line you were listening to, and the lessons you have finished;</li>
 <li>lessons and words you choose to save;</li>
 <li>daily listening time, your daily goal and your listening streak;</li>
 <li>settings such as playback speed, showing pinyin or Thai, word voice and repeat mode;</li>
 <li>whether you have completed the welcome screens;</li>
-<li>which Sunnese Pro plan is unlocked on the device.</li>
+<li>which Sunnese Pro plan is unlocked on the device;</li>
+<li>your answer on whether the usage counters may be sent, and the counters of section 1 if you agreed.</li>
 </ul>
-<p>The information in this list is not sent to us or to any third party, and we cannot see it. You can remove it at any time by deleting the app. If your device backup is turned on (for example, iCloud Backup or Google backup), the backup may include this app data; such backups are handled by Apple or Google under their own terms.</p>
+<p>We do not receive the details in this list. Only the totals named in section 1 (such as the number of lessons finished, the last lesson code and the daily goal) leave the device, and only if you agreed. You can remove the information on the device at any time by deleting the app. If your device backup is turned on (for example, iCloud Backup or Google backup), the backup may include this app data; such backups are handled by Apple or Google under their own terms.</p>
 
 <h2><span class="n">3.</span>Audio and speech</h2>
 <p>All lesson audio is included in the app and plays on your device, including while the screen is locked (background audio). If a recording for a word is not available, the app may ask your device's built-in text-to-speech feature to read that Chinese word aloud. This feature is provided by your device's operating system or by the speech engine you have chosen on your device; only lesson text is passed to it, never personal information. The app does not record audio.</p>
 
-<h2><span class="n">4.</span>Purchases</h2>
+<h2><span class="n">4.</span>Purchases and RevenueCat</h2>
 <p>Sunnese Pro subscriptions and the lifetime purchase are sold and processed by Apple through the App Store or by Google through Google Play. We never receive your card or bank details, your name, or the email address of your Apple ID or Google account.</p>
-<p>To check which products your account owns, unlock the right content and restore your purchases on a new device, the app uses <strong>RevenueCat</strong> (RevenueCat, Inc.), a service that manages in-app purchases for app developers. When the app starts, and when you buy or restore a purchase, the RevenueCat software in the app sends RevenueCat the information listed in section 1: the anonymous user ID, your purchase history for Sunnese (the store's receipt or purchase token) and basic usage and technical information. We use it only to provide Sunnese Pro and to see anonymous totals of purchases and app use, so that we can improve the app. If you ask Apple for a refund, RevenueCat may also send Apple information about that purchase and your use of it (for example, whether the content was delivered and how long you have used the app) so that Apple can decide on the request (see section 7 of the Terms of Use). It is not linked to your identity, not sold, not used for advertising and not used to track you across apps or websites owned by other companies. RevenueCat processes it on our behalf under the <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat Privacy Policy</a>. Apple and Google handle your purchase information under their own privacy policies: <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+<p>To check which products your account owns, unlock the right content and restore your purchases on a new device, the app uses <strong>RevenueCat</strong> (RevenueCat, Inc.), a service that manages in-app purchases for app developers. When the app is opened or left, and when you buy or restore a purchase, the RevenueCat software in the app sends RevenueCat the information listed in section 1: the anonymous user ID, your purchase history for Sunnese (the store's receipt or purchase token), basic usage and technical information, and the usage counters (only if you agreed). We use it only to provide Sunnese Pro and to see anonymous totals of purchases and app use, so that we can improve the app. If you ask Apple for a refund, RevenueCat may also send Apple information about that purchase and your use of it (for example, whether the content was delivered and how long you have used the app) so that Apple can decide on the request (see section 7 of the Terms of Use). It is not linked to your identity, not sold, not used for advertising and not used to track you across apps or websites owned by other companies. RevenueCat stores it on servers in the United States and processes it on our behalf only to provide these services, with protection no weaker than this policy requires, under the <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat Privacy Policy</a>. Apple and Google handle your purchase information under their own privacy policies: <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+<p><strong>How long it is kept</strong> — we keep the information in section 1 for as long as it is needed to unlock, restore and support your purchases and to see overall use, or until you ask us to delete it (see section 8).</p>
 
 <h2><span class="n">5.</span>Third-party software</h2>
-<p>Sunnese is built with the open-source frameworks React Native and Expo. The Expo modules that the app uses — for audio playback, fonts, screen navigation, on-device storage, the launch screen and on-device speech — run on your device and do not send personal information to us or to Expo. The only third-party service the app talks to is RevenueCat, for purchases (section 4). The app contains no advertising, crash-reporting, social-login or tracking SDKs.</p>
+<p>Sunnese is built with the open-source frameworks React Native and Expo. The Expo modules that the app uses — for audio playback, fonts, screen navigation, on-device storage, the launch screen and on-device speech — run on your device and do not send personal information to us or to Expo. The only third-party service the app talks to is RevenueCat, for purchases and usage counters (sections 1 and 4). The app contains no advertising, crash-reporting, social-login or tracking SDKs.</p>
 
 <h2><span class="n">6.</span>Device permissions</h2>
 <p>The app does not ask for access to your camera, microphone, location, contacts, photos or notifications. It uses the background-audio capability only so that lessons keep playing while the screen is off.</p>
 
 <h2><span class="n">7.</span>Children</h2>
-<p>Sunnese is intended for learners aged 13 and over. The app does not ask anyone, including children, for personal information, and the purchase information in section 4 is anonymous and not linked to anyone's identity.</p>
+<p>Sunnese is intended for learners aged 13 and over. The app does not ask anyone, including children, for personal information, and the information in section 1 is anonymous and not linked to anyone's identity.</p>
 
 <h2><span class="n">8.</span>Your choices and rights</h2>
-<p>We do not hold personal information that identifies app users. The data on your device stays under your control and is deleted when you delete the app. The anonymous purchase records described in section 4 are linked only to a random ID; if you would like them removed, contact us (removing them may stop your purchases from being restored automatically — you can still restore them with “Restore purchases”). If you have questions about your rights under laws such as Thailand's Personal Data Protection Act B.E. 2562 (2019) (PDPA) or the EU General Data Protection Regulation (GDPR), please contact us.</p>
+<p>We do not hold personal information that identifies app users. The data on your device stays under your control and is deleted when you delete the app. The information in section 1 is tied only to a random ID.</p>
+<ul>
+<li><strong>Withdraw your consent to the usage counters</strong> — turn off ตั้งค่า (Settings) › ส่งสถิติการใช้งาน (Send usage statistics) (version 1.0.3 or later).</li>
+<li><strong>Have the information held by RevenueCat deleted</strong> — email <a href="mailto:sunnese.support@gmail.com">sunnese.support@gmail.com</a>. <strong>To have your data deleted, please include in the email your User ID, which you can copy from the settings page of the app</strong> (at the bottom of the page; version 1.0.3 or later). The app does not store your email address, so we need this ID to find the records to delete. Please copy it before you delete the app. We will delete the purchase history and usage counters of that ID within 30 days of receiving your email with the ID. Deleting them does not cancel a subscription with Apple or Google, and may stop your purchases from being restored automatically — you can still restore them with “Restore purchases”. If you go on using the app afterwards, it starts sending information as described in this policy again.</li>
+</ul>
+<p>If you have questions about your rights under laws such as Thailand's Personal Data Protection Act B.E. 2562 (2019) (PDPA) or the EU General Data Protection Regulation (GDPR), please contact us.</p>
 
 <h2><span class="n">9.</span>If you contact us</h2>
-<p>If you email us, we receive your email address and whatever you write in your message. We use this only to reply to you, keep it only as long as needed to deal with your request, and never sell or share it.</p>
+<p>If you email us, we receive your email address and whatever you write in your message. If you include your user ID, we use it only to find your purchase or to delete your data as you asked, and do not link it to your identity for any other purpose. We use what you send only to reply to you, keep it only as long as needed to deal with your request, and never sell or share it.</p>
 
 <h2><span class="n">10.</span>This website</h2>
 <p>This page is hosted on GitHub Pages. When you visit, GitHub may log technical information such as your IP address for security purposes, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. This website itself uses no cookies, analytics or trackers.</p>
