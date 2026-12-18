@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy · Sunnese</title>
-<meta name="description" content="Sunnese Privacy Policy — no account, no ads, no tracking; learning data stays on your device. นโยบายความเป็นส่วนตัวของแอป Sunnese">
+<meta name="description" content="Sunnese Privacy Policy — no account, no ads, no tracking. Anonymous usage counters are sent only if you agree. นโยบายความเป็นส่วนตัวของแอป Sunnese — ไม่ต้องสร้างบัญชี ไม่มีโฆษณา ไม่มีการติดตาม ส่งตัวนับการใช้งานแบบไม่ระบุตัวตนเฉพาะเมื่อคุณยินยอม">
 <meta name="theme-color" content="#FAF6F0">
 <meta name="format-detection" content="telephone=no">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FAF6F0' stroke='%23B88A58' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='17' fill='%23C82A2A'/%3E%3C/svg%3E">
@@ -26,7 +26,7 @@ a:hover{text-decoration-thickness:2px}
 .lang button{appearance:none;border:0;background:transparent;color:var(--ink);font:inherit;font-size:14px;line-height:1;padding:10px 14px;cursor:pointer;min-height:40px}
 .lang button+button{border-left:1px solid var(--line)}
 .lang button[aria-pressed="true"]{background:var(--ink);color:#FFFDF9}
-.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 18px;overflow-x:auto}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 18px;overflow-x:auto;overflow-y:hidden}
 .tabs a{display:block;padding:10px 12px 11px;color:var(--muted);text-decoration:none;font-size:15px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
 .tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--red);font-weight:600}
 li>ul{margin:8px 0 4px}code{font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}
@@ -137,7 +137,7 @@ html:not([data-lang]) .tabs span[lang="en"]::before{content:" / "}
 <p><strong>ระยะเวลาเก็บข้อมูล</strong> — เราเก็บข้อมูลตามข้อ 1 ไว้เท่าที่จำเป็นต่อการปลดล็อก กู้คืน และดูแลการซื้อของคุณ และเพื่อดูภาพรวมการใช้งาน หรือจนกว่าคุณจะขอให้ลบ (ดูข้อ 8)</p>
 
 <h2><span class="n">5.</span>ซอฟต์แวร์ของบุคคลที่สาม</h2>
-<p>Sunnese สร้างด้วยเฟรมเวิร์กโอเพนซอร์ส React Native และ Expo โมดูลของ Expo ที่แอปใช้ ได้แก่ การเล่นเสียง ฟอนต์ การเปลี่ยนหน้า การจัดเก็บข้อมูลในเครื่อง หน้าจอเปิดแอป และการอ่านออกเสียงบนเครื่อง ทำงานบนเครื่องของคุณ และไม่ส่งข้อมูลส่วนบุคคลมาให้เราหรือ Expo บริการภายนอกเพียงรายเดียวที่แอปติดต่อคือ RevenueCat สำหรับการซื้อและตัวนับการใช้งาน (ข้อ 1 และข้อ 4) แอปไม่มี SDK ด้านโฆษณา การรายงานข้อขัดข้อง การเข้าสู่ระบบผ่านโซเชียล หรือการติดตามผู้ใช้</p>
+<p>Sunnese สร้างด้วยเฟรมเวิร์กโอเพนซอร์ส React Native และ Expo โมดูลของ Expo ที่แอปใช้ ได้แก่ การเล่นเสียง ฟอนต์ การเปลี่ยนหน้า การจัดเก็บข้อมูลในเครื่อง หน้าจอเปิดแอป การอ่านออกเสียงบนเครื่อง และการคัดลอกข้อความ (ตั้งแต่เวอร์ชัน 1.0.3 ใช้เฉพาะเมื่อคุณแตะเพื่อคัดลอกรหัสผู้ใช้) ทำงานบนเครื่องของคุณ และไม่ส่งข้อมูลส่วนบุคคลมาให้เราหรือ Expo บริการภายนอกเพียงรายเดียวที่แอปติดต่อคือ RevenueCat สำหรับการซื้อและตัวนับการใช้งาน (ข้อ 1 และข้อ 4) แอปไม่มี SDK ด้านโฆษณา การรายงานข้อขัดข้อง การเข้าสู่ระบบผ่านโซเชียล หรือการติดตามผู้ใช้</p>
 
 <h2><span class="n">6.</span>สิทธิ์การเข้าถึงอุปกรณ์</h2>
 <p>แอปไม่ขอสิทธิ์เข้าถึงกล้อง ไมโครโฟน ตำแหน่งที่ตั้ง รายชื่อติดต่อ รูปภาพ หรือการแจ้งเตือน และใช้ความสามารถเล่นเสียงเบื้องหลังเพียงเพื่อให้บทเรียนเล่นต่อได้ขณะปิดหน้าจอ</p>
@@ -238,7 +238,7 @@ html:not([data-lang]) .tabs span[lang="en"]::before{content:" / "}
 <p><strong>How long it is kept</strong> — we keep the information in section 1 for as long as it is needed to unlock, restore and support your purchases and to see overall use, or until you ask us to delete it (see section 8).</p>
 
 <h2><span class="n">5.</span>Third-party software</h2>
-<p>Sunnese is built with the open-source frameworks React Native and Expo. The Expo modules that the app uses — for audio playback, fonts, screen navigation, on-device storage, the launch screen and on-device speech — run on your device and do not send personal information to us or to Expo. The only third-party service the app talks to is RevenueCat, for purchases and usage counters (sections 1 and 4). The app contains no advertising, crash-reporting, social-login or tracking SDKs.</p>
+<p>Sunnese is built with the open-source frameworks React Native and Expo. The Expo modules that the app uses — for audio playback, fonts, screen navigation, on-device storage, the launch screen, on-device speech and copying text (from version 1.0.3, only when you tap to copy your User ID) — run on your device and do not send personal information to us or to Expo. The only third-party service the app talks to is RevenueCat, for purchases and usage counters (sections 1 and 4). The app contains no advertising, crash-reporting, social-login or tracking SDKs.</p>
 
 <h2><span class="n">6.</span>Device permissions</h2>
 <p>The app does not ask for access to your camera, microphone, location, contacts, photos or notifications. It uses the background-audio capability only so that lessons keep playing while the screen is off.</p>
